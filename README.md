@@ -124,3 +124,5 @@ Open `http://localhost:3000` in Chrome or Edge.
 8. `होय` / `Yes` *(spoken or typed while a draft is open to confirm and save)*
 9. `Aaj ka total hisaab kitna hua?` *(daily revenue & pending Udhaar query)*
 10. `Last entry delete karo` *(undoes the latest saved entry)*
+#   B o l S a a t h i  
+ 
