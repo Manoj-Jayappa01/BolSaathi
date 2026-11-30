@@ -1,0 +1,6 @@
+{
+  "name": "Bolsaathi",
+  "description": "India Runs on Voice — Your Intelligent Voice Munshi & Records Companion for Indian small businesses, clinics, and civic workers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
